@@ -74,26 +74,53 @@
   const reel = reelSlugs.map(s => data.projects.find(p => p.slug === s)).filter(p => p && U.firstVideo(p));
   const hv = document.getElementById('hero-video');
   const hLink = document.getElementById('hero-link');
-  let cur = 0;
-  const show = i => {
-    const p = reel[i];
-    const v = U.firstVideo(p);
-    hv.poster = v.poster || p.cover_file;
-    hv.src = v.preview || v.file;
-    hv.currentTime = 0;
+  const fade = document.getElementById('hero-fade');
+  const CLIP_MS = 9000;   // how long each clip is visible
+  const FADE_MS = 600;    // must match .viewport .fade transition
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const srcOf = p => { const v = U.firstVideo(p); return v.preview || v.file; };
+
+  // warm the browser cache for the upcoming clip
+  const preloader = document.createElement('video');
+  preloader.muted = true; preloader.preload = 'auto';
+
+  // resolves once the clip is actually playing (or after a timeout, e.g. autoplay blocked)
+  const startClip = src => new Promise(resolve => {
+    const done = () => { hv.removeEventListener('playing', done); resolve(); };
+    hv.addEventListener('playing', done);
+    setTimeout(done, 4000);
+    hv.src = src;
     hv.play().catch(() => {});
+  });
+
+  const label = (p, i) => {
     hLink.textContent = `▶ ${p.title}`;
     hLink.href = `project.html?p=${encodeURIComponent(p.slug)}`;
     document.getElementById('hero-count').textContent = `${String(i + 1).padStart(2, '0')} / ${String(reel.length).padStart(2, '0')}`;
-    document.getElementById('hero-tags').textContent = U.year(p);
   };
+
+  async function runReel() {
+    for (let i = 0; ; i = (i + 1) % reel.length) {
+      const p = reel[i];
+      await startClip(srcOf(p));       // load + start behind the black layer
+      label(p, i);
+      fade.classList.add('out');       // fade in from black
+      preloader.src = srcOf(reel[(i + 1) % reel.length]);
+      await sleep(CLIP_MS);
+      fade.classList.remove('out');    // fade out to black
+      await sleep(FADE_MS);
+    }
+  }
+
   if (reel.length) {
-    show(0);
-    // show each clip for ~9 seconds, then move on
-    setInterval(() => { cur = (cur + 1) % reel.length; show(cur); }, 9000);
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      // no auto-cycling: show the first clip as a still frame
+      hv.src = srcOf(reel[0]); label(reel[0], 0); fade.classList.add('out');
+    } else {
+      runReel();
+    }
     document.getElementById('hero-viewport').addEventListener('click', () => { location.href = hLink.href; });
     document.getElementById('hero-viewport').style.cursor = 'pointer';
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) hv.removeAttribute('autoplay');
   }
 
   // ---------- services ----------
