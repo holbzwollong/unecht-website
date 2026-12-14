@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Project — UNECHT MEDIA</title>
+  <title>Projekt — UNECHT MEDIA</title>
+  <meta name="description" content="UNECHT MEDIA: Virtual Reality, Augmented Reality und Game Development.">
   <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
@@ -12,12 +13,15 @@
   <header class="site-header">
     <div class="wrap">
       <a class="logo" href="index.html">UNECHT<span>.</span>MEDIA</a>
-      <nav class="nav" aria-label="Main">
-        <a href="index.html#work">XR Work</a>
-        <a href="index.html#services" class="hide-sm">Services</a>
-        <a href="index.html#archive" class="hide-sm">Archive</a>
-        <a href="index.html#contact">Contact</a>
-      </nav>
+      <div class="header-right">
+        <nav class="nav" aria-label="Main">
+          <a href="index.html#work" data-i18n="nav.work">XR-Projekte</a>
+          <a href="index.html#services" class="hide-sm" data-i18n="nav.services">Leistungen</a>
+          <a href="index.html#archive" class="hide-sm" data-i18n="nav.archive">Archiv</a>
+          <a href="index.html#contact" data-i18n="nav.contact">Kontakt</a>
+        </nav>
+        <div class="lang-switch" id="lang-switch" role="group" aria-label="Sprache / Language"></div>
+      </div>
     </div>
   </header>
 
@@ -26,13 +30,13 @@
       <section class="p-hero reveal" id="p-hero"></section>
       <div class="p-body" id="p-body"></div>
     </div>
-    <nav class="p-nav" id="p-nav" aria-label="More projects"></nav>
+    <nav class="p-nav" id="p-nav" aria-label="Projects"></nav>
   </main>
 
   <footer class="site-footer">
     <div class="wrap mono">
       <span>© <span id="year"></span> UNECHT MEDIA</span>
-      <a href="index.html">All projects</a>
+      <a href="index.html" data-i18n="footer.all">Alle Projekte</a>
     </div>
   </footer>
 

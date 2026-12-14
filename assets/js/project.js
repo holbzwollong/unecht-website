@@ -9,7 +9,7 @@
   const hero = document.getElementById('p-hero');
 
   if (!p) {
-    hero.innerHTML = `<a class="back mono" href="index.html">← All projects</a><h1>Not found</h1><p class="desc">This project does not exist (anymore).</p>`;
+    hero.innerHTML = `<a class="back mono" href="index.html">${U.t('footer.all')}</a><h1>${U.t('p.notfound')}</h1><p class="desc">${U.t('p.notfound.desc')}</p>`;
     U.reveal();
     return;
   }
@@ -20,7 +20,7 @@
   const tags = (p.tags || '').split(/[,|]/).map(t => t.trim()).filter(Boolean);
 
   hero.innerHTML = `
-    <a class="back mono" href="index.html#${section}">← ${isArchive ? 'Archive' : 'XR Portfolio'}</a>
+    <a class="back mono" href="index.html#${section}">${U.t(isArchive ? 'p.back.archive' : 'p.back.xr')}</a>
     <h1>${U.esc(p.title)}</h1>
     ${p.description ? `<p class="desc">${U.esc(p.description)}</p>` : ''}
     <div class="p-meta">
@@ -71,8 +71,8 @@
   const prev = list[(i - 1 + list.length) % list.length];
   const next = list[(i + 1) % list.length];
   document.getElementById('p-nav').innerHTML = `
-    <a href="project.html?p=${encodeURIComponent(prev.slug)}"><span class="mono">← Previous</span><strong>${U.esc(prev.title)}</strong></a>
-    <a href="project.html?p=${encodeURIComponent(next.slug)}"><span class="mono">Next →</span><strong>${U.esc(next.title)}</strong></a>`;
+    <a href="project.html?p=${encodeURIComponent(prev.slug)}"><span class="mono">${U.t('p.prev')}</span><strong>${U.esc(prev.title)}</strong></a>
+    <a href="project.html?p=${encodeURIComponent(next.slug)}"><span class="mono">${U.t('p.next')}</span><strong>${U.esc(next.title)}</strong></a>`;
 
   U.reveal();
 })();

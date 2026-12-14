@@ -1,12 +1,13 @@
 (async () => {
   const U = window.Unecht;
   document.getElementById('year').textContent = new Date().getFullYear();
+  document.title = U.t('meta.title');
 
   let data;
   try { data = await U.load(); }
   catch (e) {
     document.getElementById('grid-xr').innerHTML =
-      '<p class="mono">Projects could not be loaded. Open the site through a web server (see README).</p>';
+      `<p class="mono">${U.t('load.error')}</p>`;
     U.reveal();
     return;
   }

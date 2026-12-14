@@ -1,0 +1,258 @@
+{
+  "_info": "Deutsche Übersetzung. Wird beim Laden über content/projects.json gelegt. 'blocks' verweist per Index auf die Inhaltsblöcke des jeweiligen Projekts.",
+  "site": {
+    "services": [
+      "Game-Design-Kurse",
+      "Workshops: „KI als Werkzeug“",
+      "Workflow-Lösungen",
+      "Freelance Game Design"
+    ]
+  },
+  "projects": {
+    "dieburg-rooftop-garden": {
+      "description": "Eine Tour durch eine „Solarpunk“-Version des Campus Dieburg im Jahr 2045!",
+      "blocks": {
+        "0": {
+          "html": "<p>Für unser Projekt im ersten Semester haben wir beim Campusfest in Dieburg einen Expanded-Experience-Raum gestaltet. Das Thema war „Future Festival: Class of 2045“, und wir haben uns entschieden, die neuen Studierenden auf einen futuristischen Solarpunk-Campus mitzunehmen – eine Campusführung durch eine optimistische Zukunft.<br>Die Produktionszeit bis zur Deadline betrug etwa drei Wochen.<br>Die VR-Experience habe ich komplett allein umgesetzt und außerdem geholfen, das Team zu organisieren und den Raum aufzubauen.</p>"
+        }
+      },
+      "tags": "PCVR, Unity, Blender | Geführte virtuelle Umgebung"
+    },
+    "supernovr": {
+      "description": "Nutze die Arme deines Raumschiffs, um durchs All zu manövrieren und dein Portal zu reparieren, bevor die Supernova kommt!",
+      "blocks": {
+        "0": {
+          "html": "<p>Dieses Projekt ist innerhalb von sieben Tagen zusammen mit einem Freund entstanden.</p><p>Du steuerst einen Weltraum-Mech mit großen Roboterarmen und musst genug Weltraumschrott finden und sortieren, um das Ausgangsportal zu reparieren, das dich vor der drohenden Supernova rettet!</p>"
+        },
+        "1": {
+          "caption": "Ein kompletter Durchlauf, aufgenommen mit einer einfachen Third-Person-Kamera. Achte auf die Controller der Person in VR im Cockpit und darauf, wie die Mech-Arme die Bewegungen nachahmen!"
+        }
+      },
+      "tags": "PCVR, Quest Standalone, Unity, Blender | Raumschiff-Steuerung, Zeit-Challenge"
+    },
+    "vrstudio": {
+      "description": "Ein virtuelles Livestreaming- und Videoproduktionsstudio mit interaktiver Welt, Twitch-Chat-Integration und Kamerasystem.",
+      "blocks": {
+        "0": {
+          "caption": "Ein kleiner Rundgang mit dem Kamera-Tablet, das sich wie eine Kamera am Selfie-Stick herumziehen lässt. Kameras können an festen Kamerapunkten befestigt werden, die sie automatisch auf Ziele ausrichten."
+        },
+        "3": {
+          "caption": "Über den Chat lassen sich Sounds abspielen, die Umgebung verändern und verschiedene Community-Spiele mit oder gegen mich spielen – alles im virtuellen Studio."
+        },
+        "4": {
+          "caption": "Mit den Markern kann ich auf diese Tafel zeichnen und mit ihrer Rückseite radieren. Außerdem gibt es einen Knopf, um die Tafel zurückzusetzen. Ich habe ein System gebaut, mit dem mein Twitch-Chat raten kann, was ich zeichne – wer es zuerst errät, bekommt einen Punkt."
+        },
+        "5": {
+          "caption": "Das gerichtete Hauptlicht wird so gedreht, dass es die Richtung von der Sonne zur Erdkugel nachbildet."
+        },
+        "6": {
+          "caption": "Das Kamera-Tablet zeigt, was aufgenommen oder gestreamt wird. Mit Buttons lässt sich einstellen, ob die Kamera immer auf das Ziel schaut, und zwischen Tablet-Position und First-Person-Kamera wechseln."
+        },
+        "7": {
+          "caption": "Desktop-Kamerasteuerung, mit der eine zweite Person die Kamera bedienen kann, während im virtuellen Studio gestreamt wird."
+        },
+        "8": {
+          "caption": "Idle-Animation für die Augen, bis ich passende Hardware für Face-Tracking habe :) Achte auf das weiche Nachziehen von Mund, Haaren und Augen, das dem schlichten Look ein lebendiges, atmendes Gefühl gibt."
+        }
+      },
+      "tags": "PCVR, Quest Hand Tracking, Unity, Twitch-Chat-Integration, OBS, Stream-Deck-Integration"
+    },
+    "schmuu-instagram-filter": {
+      "description": "Ein niedlicher Augmented-Reality-Instagram-Filter der virtuellen Persona Schmuu. Augen und Mund der Figur reagieren auf die der Nutzerin oder des Nutzers.",
+      "blocks": {
+        "0": {
+          "html": "<p>Als Vorbereitung auf mein Bachelorprojekt habe ich einen schlichten virtuellen Avatar gestaltet. Die Figur heißt „Schmuu“, und ich habe dafür einen einfachen AR-Filter in SparkAR gebaut, um lustigen Content und Werbematerial für mein Projekt in den sozialen Medien zu erstellen.</p><p>Du kannst den Filter auf meinem <a href=\"https://www.instagram.com/halbzwilling/\" target=\"_blank\">Instagram</a> im ✨-Tab ausprobieren.</p>"
+        }
+      }
+    },
+    "roaming-ar-roomba": {
+      "description": "Demo einer Bewegungssteuerung für AR mit Perspektivwechsel.",
+      "blocks": {
+        "1": {
+          "html": "<p>Dieser kleine Roboter erkundet eine Augmented-Reality-Szene, die über der echten Welt liegt. Je nachdem, in welchem Raum sich die Figur gerade befindet, ändern sich Maßstab und Fokus der Szene dynamisch.</p><p>Die Steuerung ist recht einfach: Tippe und ziehe den Finger in eine beliebige Richtung, um dich zu bewegen. Wenn du das Handy drehst, ändert sich auch deine Vorwärtsrichtung. Mit einem zweiten Finger kannst du springen und dann in der Luft einen Dash ausführen.</p>"
+        }
+      },
+      "tags": "Android Augmented Reality, Erkundungsspiel mit Perspektive und Maßstab"
+    },
+    "punchline": {
+      "description": "Ein 7-Tage-Prototyp eines Unity- + Photon-PUN-Multiplayerspiels mit arcadeartigem Raketen-Schlagabtausch.",
+      "blocks": {
+        "0": {
+          "html": "<p>PUN.CHLINE war eine kleine Uni-Hausaufgabe, für die wir eine Woche Zeit hatten. Ziel war ein einfaches Multiplayerspiel mit dem Unity-Netzwerkpaket „Photon PUN2“ – daher auch der witzige Name.</p><p>Du spielst eine kleine Pille mit Kugeln als Händen und Kopf und versuchst, alle anderen in der Lobby mit Raketen abzuschießen, die du aus deinem Kopf feuerst. Die Lore ist komplizierter, aber das würde hier zu weit führen.</p>"
+        }
+      },
+      "tags": "Unity, 3D, Multiplayer, Netzwerk-Demo"
+    },
+    "bipolar": {
+      "description": "Zieh dich zu magnetischen Oberflächen hin oder stoß dich von ihnen ab.",
+      "blocks": {
+        "0": {
+          "html": "<p>In BIPOLAR hast du zwei Magnetpistolen, mit denen du dich zu magnetischen Objekten hinziehen oder von ihnen abstoßen kannst, um das Levelende in möglichst kurzer Zeit zu erreichen!</p><p>Ich habe einen einfachen Trailer gemacht, der das eher ungewöhnliche Bewegungssystem zeigt. Es braucht noch viel Feinschliff, aber ich glaube, es hat großes Potenzial für ein paar lustige Erinnerungen! :)</p>"
+        }
+      },
+      "tags": "PCVR + Standalone, Unity, Blender, Speedrun-Parkour mit Magnetpistolen"
+    },
+    "cutlery-xr": {
+      "description": "Eine interaktive Online-Software für Storytelling und Lehre, mit der Vortragende ihr Publikum mitten in die Präsentation holen.",
+      "blocks": {
+        "0": {
+          "html": "<p>CUTLERY ist ein Proof of Concept für ein Online-Präsentationstool – stell dir PowerPoint in VR vor. Das Projekt war Teil der EUt+-Initiative, und jedes Team bekam eine Partneruniversität, für die es einen passenden Proof of Concept entwickeln sollte. Da Zypern eine Insel ist und Kulturerbe-Programme anbietet, die für alle Geschichtsinteressierten spannend sein könnten, kamen wir auf ein virtuelles Präsentationstool für Erzählende und Wissbegierige, dem man von überall beitreten kann. Vielen Dank an meine Professorinnen und Professoren und mein Team, die das möglich gemacht haben – es war ein sehr intensives, aber unglaublich bereicherndes Kapitel meines Lebens!</p><p>Das war mein letztes Semesterprojekt im Studiengang Expanded Realities vor dem Bachelor. Neben VR-Multiplayer und Codestruktur habe ich vor allem gelernt, wie man gesund und respektvoll im Team arbeitet, wie man ein Team online und offline organisiert – und wie man ein Unity-Projekt für größere Vorhaben besser nicht aufbaut :D</p>"
+        },
+        "1": {
+          "html": "<p>Viel Spaß mit diesem albernen kleinen Trailer* für unsere <em>Byte Sized Learning</em>-Lösung!<br><small>*in einer Last-Minute-Aktion mitten in der Nacht entstanden</small></p>"
+        },
+        "3": {
+          "html": "<p>Dieser Greenlight-Trailer entstand vor der Produktionsphase. Die Wochen davor haben wir in ein solides Konzept gesteckt, aus dem ein kleiner Prototyp hervorging. Das Video sollte die technische Machbarkeit unserer Projektidee belegen. Da die meisten geplanten Features schon reibungslos zusammenspielten, haben wir die Präsentation mit Leichtigkeit bestanden! :)</p><p>Das Wortspiel mit dem „Elevator“-Pitch mussten wir einfach machen. Es ging nicht anders!</p>"
+        },
+        "5": {
+          "html": "<p>Das ist eine unserer Bühnen, nachdem wir zur Laufzeit über unser „Slide Manager“-Eventsystem einen Schwarz-Weiß-Post-Processing-Effekt angewendet haben. In diesem Moment erzählte die vortragende Person, wie es vor etwa hundert Jahren aussah, um das Publikum zeitlich zu verorten.</p>"
+        }
+      },
+      "tags": "Unity, 3D + VR, PCVR, Multiplayer, Bildung, Immersives Lernen"
+    },
+    "vr-inverse-kinematic-rig": {
+      "description": "Showcase und Tutorial zu VR-Inverse-Kinematics-Rigs (IK) in Unity mit dem Paket „Animation Rigging“.",
+      "tags": "Kostenlose Unity-Tutorial-Folien! :)",
+      "blocks": {
+        "0": {
+          "html": "<p>Auch das ist ein Teil eines größeren Projekts, in dem IK-Rigs vorkommen werden.<br>Ich habe den Workflow dafür ausführlich dokumentiert, um ihn später in einem Tutorial erklären zu können. Als Platzhaltermodell habe ich <a href=\"https://www.mixamo.com/#/?page=1&type=Character\" target=\"_blank\">Mixamo Amy</a> verwendet.</p><p>Da wir das in einer Expertengruppe an der Uni erarbeitet haben und dem Rest des Kurses zeigen sollten, wie es geht, habe ich auch eine einfache Anleitung erstellt: <a href=\"https://docs.google.com/presentation/d/1jXUydKGLKAR9I3zjJDyenz5q1D9JZFFfhTzXSvmkQ-E/edit?usp=sharing\" target=\"_blank\">HOW TO IK</a></p>"
+        }
+      }
+    },
+    "vr-spline-physics": {
+      "description": "Ein 7-Tage-Prototyp eines Kurven-Renderers auf Basis von Unitys Line Renderer, der mit anderen Objekten kollidieren und zwei VR-Controller verbinden kann.",
+      "tags": "VR, Line Renderer, Physik mit Splines",
+      "blocks": {
+        "0": {
+          "html": "<p>Dieser VR-Spline ist ein Nebenprodukt aus einem Multidisplay-Projekt für eine immersive XR-Cave.<br>Ich habe viel über Bézierkurven gelernt, darüber, wie man Objekte und Collider entlang einer Kurve erzeugt und andere Objekte darauf reagieren lässt. Die erste Ansicht stammt von einer zusätzlichen Kamera, die ich eingebaut habe, um alles auf einem Bildschirm zu sehen.</p>"
+        }
+      }
+    },
+    "vr-movement-prototypes": {
+      "description": "Mehrere Bewegungsprototypen und Aufnahmen aus verschiedenen Entwicklungsphasen: Klettern, Springen, Rutschen, Handphysik […]",
+      "blocks": {
+        "0": {
+          "html": "<p>Ich entwickle gerade Prototypen für ein größeres Puzzle-/Parkour-Spiel, das ich in Zukunft umsetzen möchte. (Das sind größtenteils einfach Bildschirmaufnahmen von zufälligen Zeitpunkten in der Entwicklung.)</p>"
+        },
+        "1": {
+          "caption": "Noch früh in der Entwicklung, aber Springen, Klettern, Ducken und Doppelsprung funktionieren bereits – genauso wie das Bewegen von Objekten in der Umgebung, um Rätsel zu lösen."
+        }
+      },
+      "tags": "PCVR, Bewegungs- und Logik-Sandbox, Proof of Concept"
+    },
+    "candy-oasis": {
+      "description": "Erlebe eine hochinteraktive Welt, inspiriert von Salvador Dalí und Süßigkeiten!",
+      "blocks": {
+        "0": {
+          "html": "<p>CANDY OASIS ist eine Virtual-Reality-Chill-out-Zone, in der man sich im Moment verlieren und endlos Spaß haben kann!</p><p>Nachdem du mit einem alten Lollimann gesprochen und ihn dann weggeworfen hast, gerätst du in einen heftigen Sandsturm, der einen uralten, lecker aussehenden Tempel freilegt. Kannst du das Rätsel lösen und die Tore zur Candy Oasis öffnen?</p><p>Wir haben das Projekt zu viert als Hauptprojekt im dritten Semester umgesetzt. Ziel war es, ein VR-Werbeprodukt für eine Marke zu konzipieren, einen Prototyp der Anwendung zu bauen und ein Konzept zu entwickeln, wie wir das Produkt in unserer Marketingstrategie einsetzen würden. Wir haben so getan, als würden wir für eine bestimmte Lolli-Firma arbeiten, und das Ganze als Teil einer 🍌 Guerilla-Marketing-Kampagne gestaltet, die Fans der Marke ausprobieren können, um auf spielerische Weise Erinnerungen zu schaffen und sich mit der Marke zu verbinden.</p><p>Der Prototyp bietet Smooth Locomotion mit Kletterfähigkeit, Schwung beim Abheben, eine interaktive KI, die dich oder deine Hände ansieht, ein eigenes Hand-Interaktionssystem (weil das SteamVR-Zeug einfach so verwirrend war, argh, sorry …) und jede Menge interaktive Gegenstände – etwa Mary-Poppins-Schirme, die auf Bäumen wachsen, und Hüpfbeeren, die du in Limo werfen kannst, um riesige Kaugummiblasen zu erzeugen, auf die du klettern kannst! Klingt völlig normal.</p>"
+        }
+      },
+      "tags": "PCVR, SteamVR, Abenteuer, Interaktive Welt"
+    },
+    "voxelbox": {
+      "description": "Eine VR-Voxel-Sandbox mit serialisierter Welt, interaktiver Blockauswahl-Palette und auf Motion-Controller zugeschnittenen Interaktionen.",
+      "tags": "VR, Sandbox-Prototyp, Chunk-Serialisierung",
+      "blocks": {
+        "0": {
+          "html": "<p>VOXELBOX ist ein VR-Sandbox-Projekt auf Voxelbasis, das ich für ein Wahlpflichtfach im vierten Semester des Studiengangs Expanded Realities an der Hochschule Darmstadt umgesetzt habe.</p><p>Ich habe viel über prozedurale Mesh-Generierung gelernt und darüber, wie man Chunks auf der Festplatte speichert und wieder lädt. Als Basis für komplexere Sandbox-Anwendungen bin ich mit dem Projekt ziemlich zufrieden.</p>"
+        }
+      }
+    },
+    "antisphere": {
+      "description": "Eine animierte digitale Skulptur für eine virtuelle Kunstgalerie. Sie zeigt die unmögliche Geometrie invertierter Kugeln.",
+      "tags": "Animierte 3D-Kunst in einer virtuellen Galerie",
+      "blocks": {
+        "1": {
+          "html": "<p>Link zum Hubs-Raum: https://hubs.mozilla.com/Ra3vMJh/volumes-of-light-and-sound/</p>"
+        }
+      }
+    },
+    "emely-in-the-dark": {
+      "description": "Ein magisches Abenteuerspiel mit Dungeon und Gegnern – aber ohne Möglichkeit, ihnen wehzutun. Entstanden als Projekt im zweiten Semester.",
+      "tags": "3D-Abenteuer, Plattformer & Rätselspiel",
+      "blocks": {
+        "0": {
+          "html": "<p>EMELY IN THE DARK ist ein Third-Person-Abenteuerspiel: Als Emely folgst du einem leuchtenden Hasen durch den Wald und landest in einer Welt, die nie das Tageslicht gesehen hat und von düster leuchtender Flora und Fauna bevölkert ist. Die Spielenden müssen herausfinden, wie verschiedene Tiere und Gegner mit ihnen interagieren, um Rätsel zu lösen. Riesige Spinnen lassen sich zum Beispiel dazu bringen, Druckplatten auszulösen, die einen neuen Weg öffnen.</p><p>Das war mein erstes größeres Solo-Unity-Projekt an der Uni. Die Hauptfigur und viele Requisiten habe ich selbst entworfen, modelliert und animiert und dabei viel über den Animator, Third-Person-Steuerung und Worldbuilding für 3D-Level gelernt.</p>"
+        }
+      }
+    },
+    "paintbox": {
+      "description": "Ein Baukasten für Puzzle-Abenteuer-Maps, gebaut in Minecraft – mit über 50 Puzzle-Elementen und Werkzeugen.",
+      "tags": "Minecraft, Sandbox-Map, Datapack, Musik, Modelle"
+    },
+    "daisy": {
+      "description": "Ein Spiel, in dem du eine Topfpflanze spielst und Licht und CO₂ in deinem Zimmer anpassen musst, um zu gewinnen.",
+      "tags": "Unity, 3D, Arduino, Elektronik, eigener Controller",
+      "blocks": {
+        "0": {
+          "html": "<p>Daisy ist eine kleine interaktive Umgebung, die über einen selbstgebauten Controller mit Arduino gesteuert wird.</p><p>Ich habe das als Abgabe für ein Wahlpflichtfach im dritten Semester umgesetzt.</p><p>Die Sensoren am Controller erfassen die Lichtverhältnisse in der echten Welt, und der virtuelle Raum passt sich daran an.</p><p>Daisy, die Pflanze, lässt sich mit Daumenstick und Knopf bewegen und passt sich ebenfalls an das Licht des Raums an, in dem sich der Controller gerade befindet. Geplant war außerdem ein Feuchtigkeitssensor, der Daisy in einen Kaktus verwandelt, der Stacheln schießen kann statt zu springen – die Spielenden hätten also kreativ werden müssen, um die Luftfeuchtigkeit im Raum zu verändern und weiterzukommen.</p><p>Alle Assets in dieser Szene habe ich selbst modelliert.</p>"
+        }
+      }
+    },
+    "craft-attack-ender-dragon": {
+      "blocks": {
+        "0": {
+          "html": "<p>END-LICH! Darauf haben alle gewartet!</p><p>Das Ganze ist multiplayerkompatibel und für Minecraft-Versionen ab 1.20.2 erstellt worden.</p><p>Installation: ZIP-Datei in den „datapacks“-Ordner eurer Welt packen! Dann entweder Welt/Server neu starten oder /reload eingeben! :)</p><p>Benutzung: Einfach ins End hüpfen und genießen!<br>Entfernen: Entweder das Datapack löschen oder mit /datapack disable deaktivieren! :)</p>"
+        },
+        "1": {
+          "text": "Endgeil.zip herunterladen (Version 1.0)"
+        }
+      }
+    },
+    "craft-attack-einweg-elytra": {
+      "blocks": {
+        "0": {
+          "html": "<p>Die weltbekannte, einzigartige, allseits beliebte und ikonische Killer-Elytra ist zurück!</p><p>Wirf eine (unbenutzte) Elytra auf einen Netherite-Block, um eine Entity zu erschaffen, die allen Spielenden in der Nähe einen Elytra-Absprung gewährt!</p><p>Die neue Version merkt sich euer aktuell ausgerüstetes Item und zieht es euch wieder an, sobald ihr landet!</p><p>Das Ganze ist multiplayerkompatibel und für Minecraft-Versionen ab 1.20.2 erstellt worden.</p><p>Installation: ZIP-Datei in den „datapacks“-Ordner eurer Welt packen! Dann entweder Welt/Server neu starten oder /reload eingeben! :)</p><p>Benutzung: Elytra-Item auf einen Netherite-Block werfen, in der Nähe der Entity stehen und springen!</p>"
+        },
+        "1": {
+          "text": "Version 1.0 herunterladen"
+        },
+        "2": {
+          "text": "Version 1.1 herunterladen"
+        },
+        "3": {
+          "html": "<p>Update 1.1:</p><ul><li>Neuer Rare-Drop „Unrecoverable Elytra“ von Phantomen</li><li>Dieses Item kann auf Eisen-, Gold-, Diamant- oder Netherite-Blöcke geworfen werden, um die neue Einweg-Elytra-Spawn-Entity zu erschaffen.</li><li>Je nach Block hält die Elytra unterschiedlich lange: Eisen 3 s, Gold 6 s, Diamant 20 s, Netherite bis zur Landung</li></ul>"
+        }
+      },
+      "title": "Craft Attack: Einweg-Elytra"
+    },
+    "pot-ui": {
+      "blocks": {
+        "0": {
+          "html": "<p>POT UI zeigt die Items in einem verzierten Krug an, wenn man mit dem Fadenkreuz darauf zeigt.<br>Das Datapack benötigt 23w41a oder eine neuere Version.</p><p>Zur Installation einfach die heruntergeladene .zip-Datei in den Ordner world/datapacks legen!</p>"
+        },
+        "1": {
+          "text": "Pot-UI-Datapack herunterladen"
+        }
+      }
+    },
+    "block-breaker-placer": {
+      "blocks": {
+        "1": {
+          "text": "Datapack V2 herunterladen (Dispenser & Observer)"
+        },
+        "2": {
+          "text": "Datapack V1 herunterladen (Dropper & Steinsäge)"
+        }
+      }
+    },
+    "randomness-macro-tutorial-world": {
+      "blocks": {
+        "1": {
+          "text": "Welt herunterladen"
+        }
+      }
+    },
+    "golf-yourself": {
+      "description": "Golfe dich mit möglichst wenigen Schlägen oder in möglichst kurzer Zeit ins Ziel! Teile deine Highscores gern mit mir in den sozialen Medien unter @halbzwilling! :)",
+      "blocks": {
+        "0": {
+          "text": "Map herunterladen (ab 23w03a)"
+        },
+        "2": {
+          "html": "<p>Für dieses Minispiel brauchst du Minecraft-Snapshot 23w03a oder neuer. Öffne die .zip-Datei und kopiere den Ordner „GolfYourself“ in deinen Ordner %appdata%\\.minecraft\\saves.</p>"
+        }
+      }
+    }
+  }
+}

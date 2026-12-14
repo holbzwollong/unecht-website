@@ -683,11 +683,11 @@
       "content": [
         {
           "type": "text",
-          "html": "<p>END-LICH! Darauf haben alle gewartet!</p><p>Das ganze ist Multiplayer-Kompatibel und für Minecraft-Versionen ab 1.20.2 erstellt worden.</p><p>Installation: ZIP-Datei in den \"Datapacks\"-Ordner eurer Welt packen! Dann entweder Welt/Server neu starten, oder /reload eingeben! :)</p><p>Benutzung: Einfach ins End hüpfen und genießen!<br>Entfernen: entweder das Datapack löschen oder mit /datapack disable deaktivieren! :)</p>"
+          "html": "<p>FINALLY! The End is here – everyone has been waiting for this!</p><p>Multiplayer-compatible and made for Minecraft 1.20.2 and newer.</p><p>Installation: put the ZIP file into the \"datapacks\" folder of your world, then restart the world/server or type /reload! :)</p><p>Usage: just hop into the End and enjoy!<br>Removal: delete the datapack or disable it with /datapack disable! :)</p>"
         },
         {
           "type": "download",
-          "text": "Download Endgeil.zip Version 1.0",
+          "text": "Download Endgeil.zip (version 1.0)",
           "link": "https://cdn.discordapp.com/attachments/441686954984079360/1174344760249552916/endgeil.zip",
           "note": "Discord-CDN-Link, vermutlich abgelaufen"
         },
@@ -706,7 +706,7 @@
       "slug": "craft-attack-einweg-elytra",
       "old_slug": "elytra",
       "collection": "archive",
-      "title": "Craft Attack: Einweg Elytra",
+      "title": "Craft Attack: One-Time Elytra",
       "date": "2023-10-15",
       "description": "",
       "tags": "",
@@ -714,23 +714,23 @@
       "content": [
         {
           "type": "text",
-          "html": "<p>Die weltbekannte, einzigartige, allseits beliebte und ikonische killer Elytra ist zurück!</p><p>Werfe eine (unbenutzte) Elytra auf einen Netherite-Block, um eine Entity zu erschaffen, die allen Spieler in der Nähe einen Elytra-Absprung gewährt!</p><p>Die neue Version behält euer aktuell ausgerüstetes Item im Hinterkopf und zieht es euch wieder an, sobald ihr landet!</p><p>Das ganze ist Multiplayer-Kompatibel und für Minecraft-Versionen ab 1.20.2 erstellt worden.</p><p>Installation: ZIP-Datei in den \"Datapacks\"-Ordner eurer Welt packen! Dann entweder Welt/Server neu starten, oder /reload eingeben! :)</p><p>Benutzung: Elytra Item auf Netherite Block werfen, in der Nähe der Entity stehen und springen!</p>"
+          "html": "<p>The world-famous, one-of-a-kind, universally beloved and iconic killer Elytra is back!</p><p>Throw an (unused) Elytra onto a Netherite block to create an entity that grants every player nearby a one-time Elytra launch!</p><p>The new version remembers the item you currently have equipped and puts it back on as soon as you land!</p><p>Multiplayer-compatible and made for Minecraft 1.20.2 and newer.</p><p>Installation: put the ZIP file into the \"datapacks\" folder of your world, then restart the world/server or type /reload! :)</p><p>Usage: throw the Elytra item onto a Netherite block, stand near the entity and jump!</p>"
         },
         {
           "type": "download",
-          "text": "Download Version 1.0",
+          "text": "Download version 1.0",
           "link": "https://cdn.discordapp.com/attachments/441686954984079360/1171083721454141541/einweg_elytra.zip",
           "note": "Discord-CDN-Link, vermutlich abgelaufen"
         },
         {
           "type": "download",
-          "text": "Download Version 1.1",
+          "text": "Download version 1.1",
           "link": "https://cdn.discordapp.com/attachments/441686954984079360/1171854716678979634/onetime_elytra_v1.1.zip",
           "note": "Discord-CDN-Link, vermutlich abgelaufen"
         },
         {
           "type": "text",
-          "html": "<p>Update 1.1:</p><ul><li>Neuer \"Unrecoverable Elytra\" Rare-Drop von Phantoms</li><li>Dieser Item kann auf Eisen- Gold- Diamant- oder Netherite Blöcke geworfen werden um die neue Einweg-Elytra-Spawn-Entity zu erschaffen.</li><li>Je nach Block, hält die Elytra unterschiedlich lange durch: Eisen: 3s, Gold: 6s, Diamant: 20s, Netherite: bis zur Landung</li></ul>"
+          "html": "<p>Update 1.1:</p><ul><li>New \"Unrecoverable Elytra\" rare drop from Phantoms</li><li>This item can be thrown onto iron, gold, diamond or Netherite blocks to create the new one-time Elytra spawn entity.</li><li>Depending on the block, the Elytra lasts for a different time: iron 3 s, gold 6 s, diamond 20 s, Netherite until landing</li></ul>"
         },
         {
           "type": "image",
