@@ -150,6 +150,26 @@ section.block { padding: 96px 0; border-top: 1px solid var(--line); }
 .card .tags { font-family: var(--mono); font-size: 11px; color: var(--dim); letter-spacing: .04em; text-transform: uppercase; }
 .card[hidden] { display: none; }
 
+/* ---------- archive (compact list) ---------- */
+.archive { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.archive li { border-bottom: 1px solid var(--line); }
+.archive a {
+  display: grid; grid-template-columns: 72px 1fr 140px 60px 24px; align-items: center; gap: 20px;
+  padding: 12px 8px; text-decoration: none; transition: background .2s;
+}
+.archive a:hover { background: var(--accent-soft); }
+.archive img { width: 72px; aspect-ratio: 1008 / 788; object-fit: cover; border: 1px solid var(--line); opacity: .75; transition: opacity .2s; }
+.archive a:hover img { opacity: 1; }
+.archive .a-title { font-weight: 600; font-size: 17px; }
+.archive a:hover .a-title, .archive a:hover .a-arrow { color: var(--accent); }
+.archive .a-arrow { color: var(--dim); transition: transform .2s; }
+.archive a:hover .a-arrow { transform: translateX(4px); }
+@media (max-width: 640px) {
+  .archive a { grid-template-columns: 56px 1fr auto; gap: 14px; }
+  .archive img { width: 56px; }
+  .archive a > .mono:first-of-type, .archive .a-arrow { display: none; }
+}
+
 /* ---------- services ---------- */
 .services { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); }
 .service { padding: 28px 24px 32px; border-right: 1px solid var(--line); background: var(--panel); transition: background .2s; }

@@ -15,11 +15,12 @@
   }
 
   document.title = `${p.title} — UNECHT MEDIA`;
-  const section = p.collection === 'mc' ? 'minecraft' : 'work';
+  const isArchive = p.collection === 'archive';
+  const section = isArchive ? 'archive' : 'work';
   const tags = (p.tags || '').split(/[,|]/).map(t => t.trim()).filter(Boolean);
 
   hero.innerHTML = `
-    <a class="back mono" href="index.html#${section}">← ${p.collection === 'mc' ? 'Minecraft' : 'XR Portfolio'}</a>
+    <a class="back mono" href="index.html#${section}">← ${isArchive ? 'Archive' : 'XR Portfolio'}</a>
     <h1>${U.esc(p.title)}</h1>
     ${p.description ? `<p class="desc">${U.esc(p.description)}</p>` : ''}
     <div class="p-meta">

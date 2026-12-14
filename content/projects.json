@@ -8,10 +8,10 @@
       "youtube": "https://www.youtube.com/@unechtXR"
     },
     "services": [
-      "Game Assets",
-      "Digital Product Placement for Businesses",
-      "Instagram Filters for Social Media Advertising",
-      "Personal Game Development Advice Session"
+      "Game Design Courses",
+      "\"AI as a Tool\" Workshops",
+      "Workflow Solutions",
+      "Freelance Game Design"
     ],
     "background_file": "media/_site/background.png"
   },
@@ -674,7 +674,7 @@
     {
       "slug": "craft-attack-ender-dragon",
       "old_slug": "endgeil",
-      "collection": "mc",
+      "collection": "archive",
       "title": "Craft Attack: Ender Dragon",
       "date": "2023-10-15",
       "description": "",
@@ -699,12 +699,13 @@
           "file": "media/craft-attack-ender-dragon/image-01.png"
         }
       ],
-      "cover_file": "media/craft-attack-ender-dragon/cover.png"
+      "cover_file": "media/craft-attack-ender-dragon/cover.png",
+      "category": "Minecraft"
     },
     {
       "slug": "craft-attack-einweg-elytra",
       "old_slug": "elytra",
-      "collection": "mc",
+      "collection": "archive",
       "title": "Craft Attack: Einweg Elytra",
       "date": "2023-10-15",
       "description": "",
@@ -739,11 +740,12 @@
           "file": "media/craft-attack-einweg-elytra/image-01.png"
         }
       ],
-      "cover_file": "media/craft-attack-einweg-elytra/cover.png"
+      "cover_file": "media/craft-attack-einweg-elytra/cover.png",
+      "category": "Minecraft"
     },
     {
       "slug": "pot-ui",
-      "collection": "mc",
+      "collection": "archive",
       "title": "Pot UI",
       "date": "2023-10-15",
       "description": "",
@@ -768,12 +770,13 @@
           "file": "media/pot-ui/image-01.png"
         }
       ],
-      "cover_file": "media/pot-ui/cover.png"
+      "cover_file": "media/pot-ui/cover.png",
+      "category": "Minecraft"
     },
     {
       "slug": "block-breaker-placer",
       "old_slug": "break-place",
-      "collection": "mc",
+      "collection": "archive",
       "title": "Block Breaker & Placer",
       "date": "2023-08-11",
       "description": "",
@@ -798,12 +801,13 @@
           "link": "https://drive.google.com/file/d/1MvHnwWA_tP1rm6EwKqQ2TW38JyJpf8CO/view?usp=sharing"
         }
       ],
-      "cover_file": "media/block-breaker-placer/cover.png"
+      "cover_file": "media/block-breaker-placer/cover.png",
+      "category": "Minecraft"
     },
     {
       "slug": "randomness-macro-tutorial-world",
       "old_slug": "randomness-makro-tutorial-world",
-      "collection": "mc",
+      "collection": "archive",
       "title": "Randomness & Macro Tutorial World",
       "date": "2023-08-06",
       "description": "",
@@ -823,12 +827,13 @@
           "link": "https://drive.google.com/file/d/1IXyeU21CZFXy_ih1NN_sugebXegDG8nr/view?usp=drive_link"
         }
       ],
-      "cover_file": "media/randomness-macro-tutorial-world/cover.png"
+      "cover_file": "media/randomness-macro-tutorial-world/cover.png",
+      "category": "Minecraft"
     },
     {
       "slug": "golf-yourself",
       "old_slug": "golfyourself",
-      "collection": "mc",
+      "collection": "archive",
       "title": "Golf Yourself",
       "date": "2023-01-24",
       "description": "Golf yourself to the goal with the least amount of strokes or in the least amount of time! Feel free to share your high scores with me on social media @halbzwilling! :)",
@@ -854,7 +859,8 @@
           "html": "<p>Use Minecraft Snapshot 23w03a or a newer version to play this minigame. Open the .zip File and copy the \"GolfYourself\" folder into your %appdata%\\.minecraft\\saves Folder.</p>"
         }
       ],
-      "cover_file": "media/golf-yourself/cover.png"
+      "cover_file": "media/golf-yourself/cover.png",
+      "category": "Minecraft"
     }
   ]
 }

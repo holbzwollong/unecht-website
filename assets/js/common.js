@@ -26,7 +26,7 @@ window.Unecht = (() => {
     const c = categories(p);
     if (c.includes('vr')) return 'VR';
     if (c.includes('ar')) return 'AR';
-    return p.collection === 'mc' ? 'Minecraft' : '3D';
+    return p.category || '3D';
   }
 
   function reveal() {

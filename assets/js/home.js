@@ -12,7 +12,7 @@
   }
 
   const xr = data.projects.filter(p => p.collection === 'xr');
-  const mc = data.projects.filter(p => p.collection === 'mc');
+  const archive = data.projects.filter(p => p.collection === 'archive');
 
   // ---------- project cards ----------
   const card = (p, i) => {
@@ -34,7 +34,15 @@
       </a>`;
   };
   document.getElementById('grid-xr').innerHTML = xr.map(card).join('');
-  document.getElementById('grid-mc').innerHTML = mc.map(card).join('');
+  // archive: compact rows
+  document.getElementById('archive-list').innerHTML = archive.map(p => `
+    <li><a href="project.html?p=${encodeURIComponent(p.slug)}">
+      <img src="${U.esc(p.cover_file)}" alt="" loading="lazy">
+      <span class="a-title">${U.esc(p.title)}</span>
+      <span class="mono">${U.esc(p.category || '')}</span>
+      <span class="mono">${U.year(p)}</span>
+      <span class="a-arrow" aria-hidden="true">→</span>
+    </a></li>`).join('');
 
   // hover preview: load and play the first project video on hover (desktop only)
   if (matchMedia('(hover: hover)').matches) {
