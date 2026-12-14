@@ -1,0 +1,12 @@
+# Uncompressed original videos (local backup only)
+_originals/
+# In-progress encodes
+*.part.mp4
+# Local tooling config
+.claude/
+# Download log (contains expiring signed URLs)
+content/download-log.txt
+# Loose files from the migration, not part of the site
+/RySZDLAwzA5_576.mp4
+/unecht__vr-spline-test__v1.mp4
+/unecht_portfolio_manifest.json

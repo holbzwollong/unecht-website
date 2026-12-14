@@ -1,0 +1,860 @@
+{
+  "site": {
+    "name": "UNECHT MEDIA",
+    "background": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/12eee676-8568-4209-8dc2-813ecc028829_rwc_104x123x1406x779x4096.png?h=b1c10e0b33d5c8c0d39b2b9587f09930",
+    "social": {
+      "twitter": "https://twitter.com/unechtXR",
+      "instagram": "https://www.instagram.com/unechtxr/",
+      "youtube": "https://www.youtube.com/@unechtXR"
+    },
+    "services": [
+      "Game Assets",
+      "Digital Product Placement for Businesses",
+      "Instagram Filters for Social Media Advertising",
+      "Personal Game Development Advice Session"
+    ],
+    "background_file": "media/_site/background.png"
+  },
+  "projects": [
+    {
+      "slug": "dieburg-rooftop-garden",
+      "old_slug": "future-testival-installation",
+      "collection": "xr",
+      "title": "Dieburg Rooftop Garden",
+      "date": "2023-08-04",
+      "description": "A tour through a \"Solar Punk\" Version of Dieburg Campus in 2045!",
+      "tags": "PCVR, Unity, Blender | Guided Virtual Environment",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/7a772a29-dd67-4866-ad2d-837f14d77a68_rwc_521x152x904x706x904.png?h=ffbbb88530cc3a5e7261cdc0b7fc6b66",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>For our first semester project, we hosted an expanded experience room during the campus festival at campus Dieburg. The topic was \"Future Festival: Class of 2045\" and we decided to introduce all the new students to a futuristic Solar Punk Campus and gave them a campus tour through an optimistic future.<br>The Production Time was about 3 Weeks until the deadline.<br>I did the VR experience in its entirety and helped tp organize the team and build the room.</p>"
+        },
+        {
+          "type": "video",
+          "ccv": "W-uAKV8WBdz",
+          "file": "media/dieburg-rooftop-garden/video-01.mp4",
+          "quality": "1080p",
+          "poster": "media/dieburg-rooftop-garden/video-01-poster.jpg",
+          "preview": "media/dieburg-rooftop-garden/video-01-preview.mp4"
+        }
+      ],
+      "cover_file": "media/dieburg-rooftop-garden/cover.png"
+    },
+    {
+      "slug": "supernovr",
+      "collection": "xr",
+      "title": "SUPERNOVR",
+      "date": "2023-03-10",
+      "description": "Use your Space-Ship-Arms to roam around space and repair your portal to safety before the supernova!",
+      "tags": "PCVR, Quest Standalone, Unity, Blender | Space Ship Movement timed Challenge",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/2961264e-355e-45ce-aae7-0d1e04eb529b_rwc_96x0x1008x788x1008.png?h=55426d4f6caecd75f43e69e3ecdbc731",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>This project was created within seven days together with a friend.</p><p>You pilot a space mech with big robot arms and need to find and sort enough space junk to repair the exit portal that saves you from the impending supernova!</p>"
+        },
+        {
+          "type": "video",
+          "ccv": "IDJcwUaZzEq",
+          "caption": "A full walkthrough captured by using a simple third-person camera. Notice the VR player's controllers in the cockpit and how the mech arms copy the movement!",
+          "file": "media/supernovr/video-01.mp4",
+          "quality": "1080p",
+          "poster": "media/supernovr/video-01-poster.jpg",
+          "preview": "media/supernovr/video-01-preview.mp4"
+        }
+      ],
+      "cover_file": "media/supernovr/cover.png"
+    },
+    {
+      "slug": "vrstudio",
+      "collection": "xr",
+      "title": "VRSTUDIO",
+      "date": "2022-11-20",
+      "description": "A Virtual live streaming and video production studio with an interactive world, twitch chat integration and a camera system.",
+      "tags": "PCVR, Quest Hand Tracking, Unity, Twitch Chat Integration, OBS, Stream Deck Integration",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/3e72e7d6-a56b-4405-8afc-43e1d8fb7c79_rwc_0x0x1312x1025x1312.png?h=b1973ad5917a33138bf93153a95332c3",
+      "content": [
+        {
+          "type": "video",
+          "ccv": "Ft3dD25HPwi",
+          "caption": "A small follow-me-around using the camera tablet that can be dragged around like a camera on a selfi stick. Cameras can be mounted on specific camera spots that can automatically configure cameras to focus on targets.",
+          "file": "media/vrstudio/video-01.mp4",
+          "quality": "1080p",
+          "poster": "media/vrstudio/video-01-poster.jpg",
+          "preview": "media/vrstudio/video-01-preview.mp4"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/W4rgALadxbc"
+        },
+        {
+          "type": "youtube",
+          "src": "https://www.youtube.com/embed/lrAJmxlVSgs"
+        },
+        {
+          "type": "video",
+          "ccv": "5PgcgXcVQX9",
+          "caption": "The Chat interaction is capable of playing sounds, changing the environment and playing with or against me in various community games all within the virtual studio.",
+          "file": "media/vrstudio/video-02.mp4",
+          "quality": "1080p",
+          "poster": "media/vrstudio/video-02-poster.jpg",
+          "preview": "media/vrstudio/video-02-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "8WsCyDwturM",
+          "caption": "I can use the markers to draw on this board and the backsides of them to erase. I also added a button to reset the board. I implemented a system that lets my twitch chat guess the word that I am drawing and gives a point to the first who guessed it.",
+          "file": "media/vrstudio/video-03.mp4",
+          "quality": "1080p",
+          "poster": "media/vrstudio/video-03-poster.jpg",
+          "preview": "media/vrstudio/video-03-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "E-j8fX58AoJ",
+          "caption": "The directional main light is being rotated to mimic the direction from the sun to the earth ball.",
+          "file": "media/vrstudio/video-04.mp4",
+          "quality": "1080p",
+          "poster": "media/vrstudio/video-04-poster.jpg",
+          "preview": "media/vrstudio/video-04-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "-4h-4auEzJe",
+          "caption": "Camera Tablet that shows what content will be recorded or streamed. I added buttons to control wether the camera always looks a the target and an option to switch between the tablet position and the first person camera.",
+          "file": "media/vrstudio/video-05.mp4",
+          "quality": "1080p",
+          "poster": "media/vrstudio/video-05-poster.jpg",
+          "preview": "media/vrstudio/video-05-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "MojWVAStfoZ",
+          "caption": "Desktop Camera Controls for a second person to operate the camera while the virtual streamer is performing",
+          "file": "media/vrstudio/video-06.mp4",
+          "quality": "1080p",
+          "poster": "media/vrstudio/video-06-poster.jpg",
+          "preview": "media/vrstudio/video-06-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "JozzK28rWYa",
+          "caption": "Idle Animation for the eyes, until I get proper hardware to track my face :) Notice the smooth following of the mouth, hair and eyes to give the simplistic look more of a smooth and breathing look and feel.",
+          "file": "media/vrstudio/video-07.mp4",
+          "quality": "720p",
+          "poster": "media/vrstudio/video-07-poster.jpg",
+          "preview": "media/vrstudio/video-07-preview.mp4"
+        }
+      ],
+      "cover_file": "media/vrstudio/cover.png"
+    },
+    {
+      "slug": "schmuu-instagram-filter",
+      "old_slug": "schmuu-ar-filter",
+      "collection": "xr",
+      "title": "Schmuu Instagram Filter",
+      "date": "2022-10-09",
+      "description": "Cute Augmented Reality Instagram Filter of a Virtual Persona called Schmuu. The character's eyes and mouth movement reacts to the user's.",
+      "tags": "Instagram, SparkAR",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/3fe06795-9ee4-437f-9341-4b4eb7754d2b_carw_202x158x5120.png?h=2200702496a2617f8ea22715607d11bf",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>I recently created a simplistic virtual avatar as a preperation for my upcoming bachelors project. This character is called \"Schmuu\" and I created a simple AR Filter in SparkAR so that I can create fun content and promotional material for my project on social media.</p><p>You can try the filter out on my <a href=\"https://www.instagram.com/halbzwilling/\" target=\"_blank\">Instagram</a> under the ✨ tab.</p>"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/c4418bab-163a-48ec-9af2-1f3650e9b8be.png?h=1ebe5962769cb1d458c9020fd850fe7c",
+          "w": 800,
+          "h": 800,
+          "file": "media/schmuu-instagram-filter/image-01.png"
+        },
+        {
+          "type": "video",
+          "ccv": "55bPZcrn8sp",
+          "file": "media/schmuu-instagram-filter/video-01.mp4",
+          "quality": "1080p",
+          "poster": "media/schmuu-instagram-filter/video-01-poster.jpg",
+          "preview": "media/schmuu-instagram-filter/video-01-preview.mp4"
+        }
+      ],
+      "cover_file": "media/schmuu-instagram-filter/cover.png"
+    },
+    {
+      "slug": "roaming-ar-roomba",
+      "old_slug": "little-robot",
+      "collection": "xr",
+      "title": "Roaming AR Roomba",
+      "date": "2022-09-14",
+      "description": "Movement Controller demo for AR with a shift in perspective.",
+      "tags": "Android Augmented Reality, Fun movement Exploration game playing with perspective and scale.",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/973ca74a-152b-4c25-b8c0-f5f3d5b6a654_rwc_851x256x247x193x247.png?h=86ef40856350947893ebb653ea9450dd",
+      "content": [
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/61121f26-80b6-4793-b631-c9b9cc7b742d.png?h=8f0481c315b0433534dfcce073087ba1",
+          "w": 635,
+          "h": 575,
+          "file": "media/roaming-ar-roomba/image-01.png"
+        },
+        {
+          "type": "text",
+          "html": "<p>This small little robot ventures through an augmented reality scene on top of the real world. Depending on the room the character is currently in, the scale and focus of the scene changes dynamically.</p><p>Controlling the robot is relatively simple: you tab and move your finger in any direction to move. Note that if you rotate your phone, your forward direction will also change. You can also tab again with a second finger to perform a jump and then dash when you are already in air and moving.</p>"
+        },
+        {
+          "type": "video",
+          "ccv": "R6UKCSR4API",
+          "file": "media/roaming-ar-roomba/video-01.mp4",
+          "quality": "1080p",
+          "poster": "media/roaming-ar-roomba/video-01-poster.jpg",
+          "preview": "media/roaming-ar-roomba/video-01-preview.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/593d706e-ad52-446d-ba62-fdada41eb8a3.png?h=ffaea8ddda948a418099ff8546363efa",
+          "w": 2340,
+          "h": 1080,
+          "file": "media/roaming-ar-roomba/image-02.png"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/0d034939-a541-4148-bacd-f51e40ffec57.png?h=343f0b15e2e034ea614a7ecfc0cf2b79",
+          "w": 2340,
+          "h": 1080,
+          "file": "media/roaming-ar-roomba/image-03.png"
+        }
+      ],
+      "cover_file": "media/roaming-ar-roomba/cover.png"
+    },
+    {
+      "slug": "punchline",
+      "collection": "xr",
+      "title": "PUN.CHLINE",
+      "date": "2022-09-14",
+      "description": "A 7-Day Prototype of a Unity + Photon PUN multiplayer game with an arcade-like rocket punch-out game.",
+      "tags": "Unity, 3D, Multiplayer, Networking Demo",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/41cff1c2-c0c5-4a20-9d21-54606d74b84b_rwc_170x591x500x391x500.png?h=49e2f985fe743546f74556ece9ed81d8",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>PUN.CHLINE is a small university homework we had to do within a week. The goal was to create a simple multiplayer game using a Unity Networking Solution Package called \"Photon PUN2\", hence the funny name.</p><p>You play as a small pill with balls as hands and head and try to shoot everyone else in the lobby with rockets that you shoot out of your head. The lore is more complicated but this would go too far here.</p>"
+        },
+        {
+          "type": "video",
+          "ccv": "TXvpbsvGrD2",
+          "file": "media/punchline/video-01.mp4",
+          "quality": "1080p",
+          "poster": "media/punchline/video-01-poster.jpg",
+          "preview": "media/punchline/video-01-preview.mp4"
+        }
+      ],
+      "cover_file": "media/punchline/cover.png"
+    },
+    {
+      "slug": "bipolar",
+      "old_slug": "bipolar-vr-magnet-gun-game",
+      "collection": "xr",
+      "title": "BIPOLAR (Prototype)",
+      "date": "2022-09-14",
+      "description": "Pull yourself towards or push yourselff off of magnetic surfaces.",
+      "tags": "PCVR + Standalone, Unity, Blender, Speedrun Magnet Gun Parcour",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/9600d3da-cb6a-4cff-b662-a93e561964d2_rwc_696x114x1049x820x1049.png?h=07a91bd0a699e26680315361795846ce",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>In BIPOLAR you have two magnet guns that can pull you towards and push you away from of magnetic objects to reach the end of the level in the least amount of time!</p><p>I made a simple trailer that shows the rather unconventional movement system. Still needs a lot of tweaking, but I think it has a lot of potential for some fun memories! :)</p>"
+        },
+        {
+          "type": "video",
+          "ccv": "GAJnmDIFQXd",
+          "file": "media/bipolar/video-01.mp4",
+          "quality": "1080p",
+          "poster": "media/bipolar/video-01-poster.jpg",
+          "preview": "media/bipolar/video-01-preview.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/ebdde0c0-09f4-4251-8ae2-9c0f0de7cf82.png?h=aa4abaf941527e731674638da9ac1d52",
+          "w": 1920,
+          "h": 1080,
+          "file": "media/bipolar/image-01.png"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/246178bf-1682-4168-8342-beeb94844cd1.png?h=9b344855831fe0edc57400235712a937",
+          "w": 1920,
+          "h": 1080,
+          "file": "media/bipolar/image-02.png"
+        }
+      ],
+      "cover_file": "media/bipolar/cover.png"
+    },
+    {
+      "slug": "cutlery-xr",
+      "old_slug": "online-xr-storytelling-room-cutlery",
+      "collection": "xr",
+      "title": "Cutlery XR",
+      "date": "2022-09-14",
+      "description": "An interactive online storytelling and education software that lets the speaker immerse their audience into the presentation.",
+      "tags": "Unity, 3D + VR, PCVR, Multiplayer, Educational, Immersive Learning",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/1b71562c-431a-4f1e-8dd6-c5a7048ddffe_rwc_369x169x611x478x611.png?h=c5d3010eb1cde5cdc0fed1888a882d80",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>CUTLERY is an online presentation tool proof of concept. Think of Powerpoint but in VR. Since this project was connected to the EUt+ initiative, we were all given a partner university to create a fitting proof of concept for them. Since Cyprus is an island and features cultural heritage programs that could be interesting for anyone studying history, we throught that a virtual presentation tool for story tellers and eager learners that can be joined from anywhere. Thanks a lot to my professors and my team for making this all possible, it was a highly intense but very rewarding chapter of my life!</p><p>This is my final semester project for the expanded realities course before my bachelors degree! I think I besides VR mutliplayer and code structure I mostly learned how to work with my team in a healthy and respectful way, how to organize a team online and offline and not to structure a unity project for bigger projects :D</p>"
+        },
+        {
+          "type": "text",
+          "html": "<p>Please enjoy this silly little trailer* for our <em>Byte Sized Learning</em> solution!<br><small>*I created in a last-minute attempt in the middle of the night</small></p>"
+        },
+        {
+          "type": "video",
+          "ccv": "6A6uVxwZt7k",
+          "file": "media/cutlery-xr/video-01.mp4",
+          "quality": "1080p",
+          "poster": "media/cutlery-xr/video-01-poster.jpg",
+          "preview": "media/cutlery-xr/video-01-preview.mp4"
+        },
+        {
+          "type": "text",
+          "html": "<p>This Greenlight Trailer was created before the production phase. The weeks before were dedicated to creating a solid concept that lead to a small prototype. This video should proof the technical feasability of our project idea. With most of the planned features working together flawlessly, we passed this presentation with ease! :)</p><p>We really did need to make this \"elevator\" pitch pun. We just had to!</p>"
+        },
+        {
+          "type": "video",
+          "ccv": "MZ5AWcWZMup",
+          "file": "media/cutlery-xr/video-02.mp4",
+          "quality": "1080p",
+          "poster": "media/cutlery-xr/video-02-poster.jpg",
+          "preview": "media/cutlery-xr/video-02-preview.mp4"
+        },
+        {
+          "type": "text",
+          "html": "<p>This is one of our stages after we applied a \"black and white\" post processing effect during runtime using our \"Slide Manager\" event system. In this moment the speaker talked about how things were roughly a hundred years ago to ground the audience into the timeline.</p>"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/6da0b513-b4de-49d8-9d66-57d0708df22b.png?h=46ce8d5ab9f14df361d358cfd24a55ec",
+          "w": 909,
+          "h": 565,
+          "file": "media/cutlery-xr/image-01.png"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/abd32a96-75ba-43c1-8106-7d8cda14bbfd.png?h=d62062c1c581d0ce43a20bc7a27972b2",
+          "w": 1513,
+          "h": 861,
+          "file": "media/cutlery-xr/image-02.png"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/2c0bc796-2978-4cfa-acaf-d9ecb9d2dc32.png?h=94198f1662cb281c9db260739ac230e3",
+          "w": 1354,
+          "h": 477,
+          "file": "media/cutlery-xr/image-03.png"
+        }
+      ],
+      "cover_file": "media/cutlery-xr/cover.png"
+    },
+    {
+      "slug": "vr-inverse-kinematic-rig",
+      "collection": "xr",
+      "title": "VR Inverse Kinematic Rig",
+      "date": "2022-05-19",
+      "description": "A showcase and tutorial about VR inverse kinematic (IK) rigs in Unity using the \"Animation Rigging\" package.",
+      "tags": "Free Unity Tutorial Slides! :)",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/61be7fa7-79ca-49fe-88df-5ccd36082ce9_rwc_131x94x452x354x452.png?h=107154ac1d4bb61d4970043ca6371a86",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>This is yet another part of a bigger project that will feature IK Rigs.<br>For this I also documented the workflow in detail, so that I can later explain it in a Tutorial at some point. Used <a href=\"https://www.mixamo.com/#/?page=1&type=Character\" target=\"_blank\">Mixamo Amy</a> as a placeholder model.</p><p>Because we did this in an expert group in university and we were supposed to teach the rest of the class how we did it, I also created a simple guide: <a href=\"https://docs.google.com/presentation/d/1jXUydKGLKAR9I3zjJDyenz5q1D9JZFFfhTzXSvmkQ-E/edit?usp=sharing\" target=\"_blank\">HOW TO IK</a></p>"
+        },
+        {
+          "type": "video",
+          "ccv": "QYdL6PyH22q",
+          "file": "media/vr-inverse-kinematic-rig/video-01.mp4",
+          "quality": "720p",
+          "poster": "media/vr-inverse-kinematic-rig/video-01-poster.jpg",
+          "preview": "media/vr-inverse-kinematic-rig/video-01-preview.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/9229d7a2-b10d-48c0-9ec2-17036438a078.gif?h=de1b7c6c805bba92a407b4ed3c7365c3",
+          "w": 853,
+          "h": 480,
+          "file": "media/vr-inverse-kinematic-rig/image-01.gif"
+        }
+      ],
+      "cover_file": "media/vr-inverse-kinematic-rig/cover.png"
+    },
+    {
+      "slug": "vr-spline-physics",
+      "old_slug": "vr-spline-test",
+      "collection": "xr",
+      "title": "VR Spline Physics",
+      "date": "2022-05-11",
+      "description": "A 7-Day Prototype of a curve-renderer using Unity's line renderer that can collide with other objects and connect two vr controllers.",
+      "tags": "VR, Line Renderer, Physics with Splines",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/53106475-fd79-46b1-a7f5-3b07f84aba85_rwc_751x190x503x393x503.png?h=50190bd79233bc2d2d35df121f300d3a",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>This VR Spline is a side product from a Multidisplay Immersive XR Cave project.<br>I learned a lot about Bézier Curves, how to spawn objects/colliders along one and how to make other objects react to them. The first view is an extra Camera I installed to see everything that's happening on one screen.</p>"
+        },
+        {
+          "type": "video",
+          "ccv": "RySZDLAwzA5",
+          "file": "media/vr-spline-physics/video-01.mp4",
+          "quality": "720p",
+          "poster": "media/vr-spline-physics/video-01-poster.jpg",
+          "preview": "media/vr-spline-physics/video-01-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "LWh_QoAVCDd",
+          "file": "media/vr-spline-physics/video-02.mp4",
+          "quality": "1080p",
+          "poster": "media/vr-spline-physics/video-02-poster.jpg",
+          "preview": "media/vr-spline-physics/video-02-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "Rr3Wmq7aDRS",
+          "file": "media/vr-spline-physics/video-03.mp4",
+          "quality": "720p",
+          "poster": "media/vr-spline-physics/video-03-poster.jpg",
+          "preview": "media/vr-spline-physics/video-03-preview.mp4"
+        }
+      ],
+      "cover_file": "media/vr-spline-physics/cover.png"
+    },
+    {
+      "slug": "vr-movement-prototypes",
+      "collection": "xr",
+      "title": "VR Movement Prototypes",
+      "date": "2022-05-11",
+      "description": "Several Movement Prototypes and recordings of different stages in development. Climbing, Jumping, Sliding, Hand Physics [...]",
+      "tags": "PCVR, Movement + Logic Sandbox Proof of Concept",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/64c98994-61ea-4eb4-ae7a-3de10889ae48_rwc_368x435x819x640x819.png?h=bf0fecdeecfd839157fb03d685596c24",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>I'm Currently prototyping for a larger puzzle / parcour game I would like to do in the future. (These are mostly just screen recordings of random points in development)</p>"
+        },
+        {
+          "type": "video",
+          "ccv": "LjMkH69vSFR",
+          "caption": "This is still early in development, but the jumping, climbing, crouching and air jumping as well as manipulating objects around you to solve puzzles are functional.",
+          "file": "media/vr-movement-prototypes/video-01.mp4",
+          "quality": "720p",
+          "poster": "media/vr-movement-prototypes/video-01-poster.jpg",
+          "preview": "media/vr-movement-prototypes/video-01-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "NnTkxfXMnuo",
+          "file": "media/vr-movement-prototypes/video-02.mp4",
+          "quality": "720p",
+          "poster": "media/vr-movement-prototypes/video-02-poster.jpg",
+          "preview": "media/vr-movement-prototypes/video-02-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "GPTof48Pm_b",
+          "file": "media/vr-movement-prototypes/video-03.mp4",
+          "quality": "720p",
+          "poster": "media/vr-movement-prototypes/video-03-poster.jpg",
+          "preview": "media/vr-movement-prototypes/video-03-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "7AoLMMawfJ5",
+          "file": "media/vr-movement-prototypes/video-04.mp4",
+          "quality": "720p",
+          "poster": "media/vr-movement-prototypes/video-04-poster.jpg",
+          "preview": "media/vr-movement-prototypes/video-04-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "MDFLocWRFJY",
+          "file": "media/vr-movement-prototypes/video-05.mp4",
+          "quality": "720p",
+          "poster": "media/vr-movement-prototypes/video-05-poster.jpg",
+          "preview": "media/vr-movement-prototypes/video-05-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "MDy4SURHJEM",
+          "file": "media/vr-movement-prototypes/video-06.mp4",
+          "quality": "1080p",
+          "poster": "media/vr-movement-prototypes/video-06-poster.jpg",
+          "preview": "media/vr-movement-prototypes/video-06-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "CSAgt3NJHpi",
+          "file": "media/vr-movement-prototypes/video-07.mp4",
+          "quality": "1080p",
+          "poster": "media/vr-movement-prototypes/video-07-poster.jpg",
+          "preview": "media/vr-movement-prototypes/video-07-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "77GYrzb6qsz",
+          "file": "media/vr-movement-prototypes/video-08.mp4",
+          "quality": "1080p",
+          "poster": "media/vr-movement-prototypes/video-08-poster.jpg",
+          "preview": "media/vr-movement-prototypes/video-08-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "7DgKQX88eU6",
+          "file": "media/vr-movement-prototypes/video-09.mp4",
+          "quality": "1080p",
+          "poster": "media/vr-movement-prototypes/video-09-poster.jpg",
+          "preview": "media/vr-movement-prototypes/video-09-preview.mp4"
+        },
+        {
+          "type": "video",
+          "ccv": "2Sr4FafihRT",
+          "file": "media/vr-movement-prototypes/video-10.mp4",
+          "quality": "1080p",
+          "poster": "media/vr-movement-prototypes/video-10-poster.jpg",
+          "preview": "media/vr-movement-prototypes/video-10-preview.mp4"
+        }
+      ],
+      "cover_file": "media/vr-movement-prototypes/cover.png"
+    },
+    {
+      "slug": "candy-oasis",
+      "collection": "xr",
+      "title": "CANDY OASIS",
+      "date": "2021-08-04",
+      "description": "Experience a highly Interactive World inspired by Salvador Dali and Candy!",
+      "tags": "PCVR, SteamVR, Adventure, Interactive World",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/b8a2210b-b0ce-4991-abaf-857c1d24c5c5_rwc_109x0x963x753x963.png?h=4c9aa5913beabf7b425c51bb8919ea8b",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>CANDY OASIS is a virtual reality chill-out zone to get lost in the moment and have fun forever!</p><p>After talking and then throwing away and old lollipop man, you find yourself in a heavy sandstorm which uncoveres an ancient, tasty looking temple. Can you solve the riddle and open the gates to the candy oasis?</p><p>We created this project as a group of four for our 3rd semester's main project. The goal was to conceptualize a virtual reality advertisement product for a brand and create a prototype for the apllication as well as a concept on how we would use this product in our marketing strategy. We chose to pretend to work for a certain lollipop company and designed it as part of a 🍌 Guerilla Marketing campain that fans of the brand can try out and make memories with it to connect them to the brand in a fun and enjoyable way.</p><p>This prototype features smooth locomotion with a climbing ability, liftoff momentum, interactive AI that looks at you or your hands, an own hand interaction system because the SteamVR stuff was just so confusing argh. sorry.. oh yeah and a lot of interactive items such as marry poppin's umbrella growing from trees and bouncy berries that you can throw into soda to create giant bubblegum bubbles that you can climb on! This sounds absolutly normal.</p>"
+        },
+        {
+          "type": "video",
+          "ccv": "4-i56VmIhPU",
+          "file": "media/candy-oasis/video-01.mp4",
+          "quality": "720p",
+          "poster": "media/candy-oasis/video-01-poster.jpg",
+          "preview": "media/candy-oasis/video-01-preview.mp4"
+        }
+      ],
+      "cover_file": "media/candy-oasis/cover.png"
+    },
+    {
+      "slug": "voxelbox",
+      "old_slug": "neonvr",
+      "collection": "xr",
+      "title": "VOXELBOX",
+      "date": "2021-02-05",
+      "description": "A VR voxel sandbox with a serialized world, an interactive block selection pallete and interactions designed for motion controllers.",
+      "tags": "VR, Sandbox Prototype, Chunk Serialization",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/b258df4a-eeeb-42fb-94cd-2e7cc46a54ce_rwc_201x247x522x408x522.png?h=a374c3d2c8205338f3fd368265141e61",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>VOXELBOX is a VR voxel based Sandbox project I did for a 4th semester's elective in the Expanded Realities study course at the Hochschule Darmstadt.</p><p>I learned a lot about procedural mesh generation and how to save and load chunks to the hard drive. I am pretty happy with this project as a base for more complex sandbox applications.</p>"
+        },
+        {
+          "type": "video",
+          "ccv": "Ndw695AXUd6",
+          "file": "media/voxelbox/video-01.mp4",
+          "quality": "720p",
+          "poster": "media/voxelbox/video-01-poster.jpg",
+          "preview": "media/voxelbox/video-01-preview.mp4"
+        }
+      ],
+      "cover_file": "media/voxelbox/cover.png"
+    },
+    {
+      "slug": "antisphere",
+      "collection": "xr",
+      "title": "ANTISPHERE",
+      "date": "2021-07-16",
+      "description": "An animated, digital sculpture meant to be displayed in a virtual art galery. It shows the impossible geometry of inverted spheres.",
+      "tags": "3D Animated Art dispalyed in Virtual Galery",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/e4e0fe93-3bda-480d-8666-7c843025c7e6_rwc_164x102x468x366x468.png?h=8bd11f24f529d11947660e5b0f4c4d03",
+      "content": [
+        {
+          "type": "video",
+          "ccv": "V6gZi8xTjh7",
+          "file": "media/antisphere/video-01.mp4",
+          "quality": "720p",
+          "poster": "media/antisphere/video-01-poster.jpg",
+          "preview": "media/antisphere/video-01-preview.mp4"
+        },
+        {
+          "type": "text",
+          "html": "<p>Link to the Hubs room: https://hubs.mozilla.com/Ra3vMJh/volumes-of-light-and-sound/</p>"
+        },
+        {
+          "type": "video",
+          "ccv": "Uvp9CgqbAX8",
+          "file": "media/antisphere/video-02.mp4",
+          "quality": "720p",
+          "poster": "media/antisphere/video-02-poster.jpg",
+          "preview": "media/antisphere/video-02-preview.mp4"
+        }
+      ],
+      "cover_file": "media/antisphere/cover.png"
+    },
+    {
+      "slug": "emely-in-the-dark",
+      "collection": "xr",
+      "title": "EMELY IN THE DARK",
+      "date": "2021-08-04",
+      "description": "A magical adventure game with a dungeon and enemies but no way to hurt them. created for a second-semester project.",
+      "tags": "3D Adventure, Platformer & Puzzle Game",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/f08199d5-3144-4bfc-92e6-9c5ebc2ae297_rwc_907x91x1008x788x1008.jpg?h=df95ff52bfdfa7a3966a8e0a28ebd1a2",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>EMELY IN THE DARK is a third person adventure game where you as Emely follow a glowing rabbit through the forest and end up in a world that has never seen the light of day that is inhabited by gloomy glowing flora and fauna. The player has to figure out how different animals and enemies interact with them in order to solve puzzles. Giant Spiders for example can be tricked to trigger pressure plates that open up a new way to progress</p><p>This project was my first bigger solo unity project I did for university. I designed, modeled and animated the Main character and a lot of props myself and learned a lot about how to use the animator and how to do third person controlls and worldbuilding for 3D levels.</p>"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/631a2d51-467e-47dd-a0b6-a77844b38f23.jpg?h=f05f7ca95786c1764c011f483cce62da",
+          "w": 1920,
+          "h": 1080,
+          "file": "media/emely-in-the-dark/image-01.jpg"
+        }
+      ],
+      "cover_file": "media/emely-in-the-dark/cover.jpg"
+    },
+    {
+      "slug": "paintbox",
+      "collection": "xr",
+      "title": "PAINTBOX",
+      "date": "2020-08-04",
+      "description": "A puzzle adventure map creation toolbox created inside Minecraft. It features more than 50 Puzzle elements and tools.",
+      "tags": "Minecraft, Sandbox Map, Datapack, Music, Models",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/d97d031f-daf7-43e8-a039-88e11b42a9dd_rwc_720x29x429x335x429.png?h=876939e1c12ecdb257e4bc3e4f601431",
+      "content": [],
+      "cover_file": "media/paintbox/cover.png"
+    },
+    {
+      "slug": "daisy",
+      "collection": "xr",
+      "title": "DAISY",
+      "date": "2021-08-04",
+      "description": "A game where you play as a pottet plant and have to adjust the light and co2 levels in your room to win.",
+      "tags": "Unity, 3D, Arduino, Electronics Studies, Custom Controller",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/52639d6d-9ae6-48af-99dd-22913b3c9960_rwc_17x9x418x326x418.png?h=469e6383c892fa6eaf8d1ac870335146",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>Daisy is a small interactive environment that is controlled by a custom made controller powered by an arduino.</p><p>I created this as a deliverable for one of my 3rd semester's electives.</p><p>The sensors on the controller track the lighting condition in the real world and the room adapts to it.</p><p>Daisy the plant can be moved by using the thumb stick and button, she will also adapt to the lighting situation of the room the controller is currently in. Further plans where to use a humidity sensor and change daisy's apearance to a cactus that can shoot spiked instead of jumping, forcing the player to get creative in changing the rooms humidity level in order to progress.</p><p>I modeled all the assets used in this scene.</p>"
+        },
+        {
+          "type": "video",
+          "ccv": "7bgF8y63BXY",
+          "file": "media/daisy/video-01.mp4",
+          "quality": "720p",
+          "poster": "media/daisy/video-01-poster.jpg",
+          "preview": "media/daisy/video-01-preview.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/11499487-9942-4ee8-a4b2-925ace68b3e3.png?h=c758a3df2124830950acb61fa392f939",
+          "w": 1102,
+          "h": 742,
+          "file": "media/daisy/image-01.png"
+        }
+      ],
+      "cover_file": "media/daisy/cover.png"
+    },
+    {
+      "slug": "craft-attack-ender-dragon",
+      "old_slug": "endgeil",
+      "collection": "mc",
+      "title": "Craft Attack: Ender Dragon",
+      "date": "2023-10-15",
+      "description": "",
+      "tags": "",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/eed4d60e-2ee3-41a2-a869-c99bd5c2f375_rwc_812x328x427x334x427.png?h=ae320da74eb4f6d9d96fcc4ca92f3194",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>END-LICH! Darauf haben alle gewartet!</p><p>Das ganze ist Multiplayer-Kompatibel und für Minecraft-Versionen ab 1.20.2 erstellt worden.</p><p>Installation: ZIP-Datei in den \"Datapacks\"-Ordner eurer Welt packen! Dann entweder Welt/Server neu starten, oder /reload eingeben! :)</p><p>Benutzung: Einfach ins End hüpfen und genießen!<br>Entfernen: entweder das Datapack löschen oder mit /datapack disable deaktivieren! :)</p>"
+        },
+        {
+          "type": "download",
+          "text": "Download Endgeil.zip Version 1.0",
+          "link": "https://cdn.discordapp.com/attachments/441686954984079360/1174344760249552916/endgeil.zip",
+          "note": "Discord-CDN-Link, vermutlich abgelaufen"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/4d84584c-9e7c-4065-8821-dca3ddf5f91c.png?h=e4a62f4db895551edff46273553b61c2",
+          "w": 1920,
+          "h": 1057,
+          "file": "media/craft-attack-ender-dragon/image-01.png"
+        }
+      ],
+      "cover_file": "media/craft-attack-ender-dragon/cover.png"
+    },
+    {
+      "slug": "craft-attack-einweg-elytra",
+      "old_slug": "elytra",
+      "collection": "mc",
+      "title": "Craft Attack: Einweg Elytra",
+      "date": "2023-10-15",
+      "description": "",
+      "tags": "",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/3912b72d-2729-421c-bbb5-601b2c54b527_rwc_828x437x569x445x569.png?h=c2ef9d4cdbd1b98df8e1c85d22338f8f",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>Die weltbekannte, einzigartige, allseits beliebte und ikonische killer Elytra ist zurück!</p><p>Werfe eine (unbenutzte) Elytra auf einen Netherite-Block, um eine Entity zu erschaffen, die allen Spieler in der Nähe einen Elytra-Absprung gewährt!</p><p>Die neue Version behält euer aktuell ausgerüstetes Item im Hinterkopf und zieht es euch wieder an, sobald ihr landet!</p><p>Das ganze ist Multiplayer-Kompatibel und für Minecraft-Versionen ab 1.20.2 erstellt worden.</p><p>Installation: ZIP-Datei in den \"Datapacks\"-Ordner eurer Welt packen! Dann entweder Welt/Server neu starten, oder /reload eingeben! :)</p><p>Benutzung: Elytra Item auf Netherite Block werfen, in der Nähe der Entity stehen und springen!</p>"
+        },
+        {
+          "type": "download",
+          "text": "Download Version 1.0",
+          "link": "https://cdn.discordapp.com/attachments/441686954984079360/1171083721454141541/einweg_elytra.zip",
+          "note": "Discord-CDN-Link, vermutlich abgelaufen"
+        },
+        {
+          "type": "download",
+          "text": "Download Version 1.1",
+          "link": "https://cdn.discordapp.com/attachments/441686954984079360/1171854716678979634/onetime_elytra_v1.1.zip",
+          "note": "Discord-CDN-Link, vermutlich abgelaufen"
+        },
+        {
+          "type": "text",
+          "html": "<p>Update 1.1:</p><ul><li>Neuer \"Unrecoverable Elytra\" Rare-Drop von Phantoms</li><li>Dieser Item kann auf Eisen- Gold- Diamant- oder Netherite Blöcke geworfen werden um die neue Einweg-Elytra-Spawn-Entity zu erschaffen.</li><li>Je nach Block, hält die Elytra unterschiedlich lange durch: Eisen: 3s, Gold: 6s, Diamant: 20s, Netherite: bis zur Landung</li></ul>"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/d8b4674e-9929-4458-8528-31b01eb48b59.png?h=39893b98ad84fc54290d47ea07c49863",
+          "w": 1920,
+          "h": 1080,
+          "file": "media/craft-attack-einweg-elytra/image-01.png"
+        }
+      ],
+      "cover_file": "media/craft-attack-einweg-elytra/cover.png"
+    },
+    {
+      "slug": "pot-ui",
+      "collection": "mc",
+      "title": "Pot UI",
+      "date": "2023-10-15",
+      "description": "",
+      "tags": "",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/bba4cec8-84e6-41ac-baef-578a4dd0eb44_carw_202x158x5120.png?h=ee812323642579fb45fbc50f2dcb002b",
+      "content": [
+        {
+          "type": "text",
+          "html": "<p>POT UI shows the Items contained in a decorated pot when hovering over them.<br>This Datapack requires 23W41A or a newer version to work properly.</p><p>To install it, simply drop the downloaded .zip file in your world/datapacks folder!</p>"
+        },
+        {
+          "type": "download",
+          "text": "Download Pot UI Datapack",
+          "link": "https://cdn.discordapp.com/attachments/441686954984079360/1163103119119495289/pot_ui.zip",
+          "note": "Discord-CDN-Link, vermutlich abgelaufen"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/6165aa28-2649-4d07-bed1-c3fff8fd5c6d.png?h=2e33bd8ea60061af05e2dc8c2133d0dd",
+          "w": 1920,
+          "h": 1057,
+          "file": "media/pot-ui/image-01.png"
+        }
+      ],
+      "cover_file": "media/pot-ui/cover.png"
+    },
+    {
+      "slug": "block-breaker-placer",
+      "old_slug": "break-place",
+      "collection": "mc",
+      "title": "Block Breaker & Placer",
+      "date": "2023-08-11",
+      "description": "",
+      "tags": "",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/f14eca42-1425-4da0-b8d8-e017a2126350_rwc_175x0x1381x1080x1381.png?h=e0442aa4966ce548a01a77a16eaf4150",
+      "content": [
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/9f4053b2-0a48-4f58-b3f6-9122c743b5f1.png?h=8eff105dcf7ef385fd61be3ddd16d5a5",
+          "w": 1920,
+          "h": 1080,
+          "file": "media/block-breaker-placer/image-01.png"
+        },
+        {
+          "type": "download",
+          "text": "Download Datapack V2! (Dispenser & Observer)",
+          "link": "https://drive.google.com/file/d/1S28HVlj_gN0z85MBrNwvssbo0a9sZN1b/view?usp=sharing"
+        },
+        {
+          "type": "download",
+          "text": "Download Datapack V1 (Dropper & Stone Cutter)",
+          "link": "https://drive.google.com/file/d/1MvHnwWA_tP1rm6EwKqQ2TW38JyJpf8CO/view?usp=sharing"
+        }
+      ],
+      "cover_file": "media/block-breaker-placer/cover.png"
+    },
+    {
+      "slug": "randomness-macro-tutorial-world",
+      "old_slug": "randomness-makro-tutorial-world",
+      "collection": "mc",
+      "title": "Randomness & Macro Tutorial World",
+      "date": "2023-08-06",
+      "description": "",
+      "tags": "",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/1b4f6f9d-c761-4cf1-91b9-c78279801780_carw_202x158x5120.png?h=b5000c8ec70a3d7e869324f3dad9c8e2",
+      "content": [
+        {
+          "type": "image",
+          "url": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/64d3ec49-37e5-48f3-be58-57ebe948fd08.png?h=4dce9b6579d0c93e8f770a8327a3cdd2",
+          "w": 1920,
+          "h": 1080,
+          "file": "media/randomness-macro-tutorial-world/image-01.png"
+        },
+        {
+          "type": "download",
+          "text": "Download World",
+          "link": "https://drive.google.com/file/d/1IXyeU21CZFXy_ih1NN_sugebXegDG8nr/view?usp=drive_link"
+        }
+      ],
+      "cover_file": "media/randomness-macro-tutorial-world/cover.png"
+    },
+    {
+      "slug": "golf-yourself",
+      "old_slug": "golfyourself",
+      "collection": "mc",
+      "title": "Golf Yourself",
+      "date": "2023-01-24",
+      "description": "Golf yourself to the goal with the least amount of strokes or in the least amount of time! Feel free to share your high scores with me on social media @halbzwilling! :)",
+      "tags": "",
+      "cover": "https://cdn.myportfolio.com/57a9322c-0af7-4913-bb8d-e065ed3233af/365e38c5-a1d4-42b3-9459-ba7c91ea7dc9_rwc_524x165x868x678x868.png?h=f3d26cd158b58ec4c191323c7245dcbf",
+      "content": [
+        {
+          "type": "download",
+          "text": "Download Map (23w03a or Newer)",
+          "link": "https://cdn.discordapp.com/attachments/441686954984079360/1067150266882863124/GolfYourself_Alpha_0.01.zip",
+          "note": "Discord-CDN-Link, vermutlich abgelaufen"
+        },
+        {
+          "type": "video",
+          "ccv": "BBcImtgtXt9",
+          "file": "media/golf-yourself/video-01.mp4",
+          "quality": "1080p",
+          "poster": "media/golf-yourself/video-01-poster.jpg",
+          "preview": "media/golf-yourself/video-01-preview.mp4"
+        },
+        {
+          "type": "text",
+          "html": "<p>Use Minecraft Snapshot 23w03a or a newer version to play this minigame. Open the .zip File and copy the \"GolfYourself\" folder into your %appdata%\\.minecraft\\saves Folder.</p>"
+        }
+      ],
+      "cover_file": "media/golf-yourself/cover.png"
+    }
+  ]
+}
